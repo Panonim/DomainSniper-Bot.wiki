@@ -1,1 +1,1 @@
-Welcome to the DomainSniper-Bot wiki!
+Welcome to the Domain Sniper wiki!
