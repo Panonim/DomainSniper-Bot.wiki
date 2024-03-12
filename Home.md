@@ -1,1 +1,2 @@
-Welcome to the Domain Sniper wiki!
+## Contents
+• [How to get id?](https://bluee.dev)
