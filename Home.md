@@ -1,2 +1,1 @@
-## Contents
-• [How to get id?](https://bluee.dev)
+Nothing here for today
